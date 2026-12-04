@@ -11,7 +11,7 @@ permissions:
   id-token: write
 
 concurrency:
-  group: pages
+  group: pages-korean-only
   cancel-in-progress: true
 
 jobs:
