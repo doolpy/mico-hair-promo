@@ -22,7 +22,7 @@ shareButton.addEventListener("click", () => {
     },
     buttons: [
       { title: "인스타그램 팔로우", link: { mobileWebUrl: INSTAGRAM_URL, webUrl: INSTAGRAM_URL } },
-      { title: "왓츠앱 예약", link: { mobileWebUrl: WHATSAPP_URL, webUrl: WHATSAPP_URL } }
+      { title: "왓츠앱으로 예약", link: { mobileWebUrl: WHATSAPP_URL, webUrl: WHATSAPP_URL } }
     ]
   });
 });
