@@ -1,6 +1,7 @@
 // 카카오톡 공유에 사용하는 공개 JavaScript 키입니다.
 const KAKAO_JAVASCRIPT_KEY = "e90a5f0f838ac52493c2f4ae88421f13";
-const SITE_URL = "https://doolpy.github.io/mico-hair-promo/";
+const SITE_URL = "https://mico-hair-promo.pages.dev/";
+const POSTER_URL = `${SITE_URL}assets/anniversary-poster.png`;
 const INSTAGRAM_URL = "https://www.instagram.com/mico_hair_johor/";
 const WHATSAPP_URL = "https://wa.me/60172412011";
 
@@ -18,6 +19,7 @@ shareButton.addEventListener("click", () => {
     content: {
       title: "살롱 드 미코 | 8주년 기념",
       description: "인스타그램 팔로우 후 왓츠앱으로 예약하고 방문하시면 20% 할인됩니다. 커트 제외.",
+      imageUrl: POSTER_URL,
       link: { mobileWebUrl: SITE_URL, webUrl: SITE_URL }
     },
     buttons: [
