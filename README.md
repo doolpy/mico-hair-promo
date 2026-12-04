@@ -7,7 +7,7 @@ Single-page, mobile-friendly anniversary promotion with English, Korean and Chin
 1. Add the anniversary poster at `assets/anniversary-poster.jpg` (KakaoTalk sharing needs a publicly accessible image URL).
 2. Replace `YOUR_KAKAO_JAVASCRIPT_KEY` in `app.js` with the app's JavaScript key. This is a public browser key, not the Admin key.
 3. Register `doolpy.github.io` under the JavaScript key's web domains and register the final page URL as Product Link.
-4. Enable GitHub Pages from the repository's `main` branch, root directory.
+4. GitHub Pages is configured to publish from the Actions workflow in `.github/workflows/pages.yml`.
 
 The Kakao feed message supports up to two buttons, used here for Instagram and WhatsApp. It needs no backend, user login, analytics, or personal data collection.
 
