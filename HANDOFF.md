@@ -16,8 +16,8 @@ SALON de MICO 8주년 20% 할인 홍보 페이지 및 KakaoTalk Feed 공유 카�
 
 ## 계속 진행할 때 우선 받을 항목
 1. 기존 8주년 이벤트 포스터 이미지 파일 (대화에 첨부하거나 경로 제공). 저장 위치는 `assets/anniversary-poster.jpg`로 맞추고 Open Graph와 카카오 카드에 사용한다.
-2. 사용자가 Kakao Developers에서 만든 SALON de MICO 앱의 **JavaScript 키**. 이 값은 브라우저에서 공개되는 키이므로 사이트 코드에 넣을 수 있다. Admin 키나 비밀번호는 받지 않는다.
-3. Kakao Developers 앱 설정에서 사용자가 직접 완료할 조작: 앱 생성/필요한 이용약관 승인, 로고/사업자 정보 등록, JavaScript 플랫폼 도메인 `https://doolpy.github.io` 등록, Product Link `https://doolpy.github.io/mico-hair-promo/` 허용, 무료 쿼터만 사용하고 유료 추가 사용을 활성화하지 않음.
+2. JavaScript 키는 2026-12-04에 사용자로부터 받아 `app.js`에 반영하고 공개 Pages 사이트에 재배포 완료. 이 값은 브라우저에서 공개되는 키이다. Admin 키나 비밀번호는 받지 않는다.
+3. Kakao Developers 앱 설정에서 사용자가 직접 완료했는지 확인할 항목: 앱 생성/필요한 이용약관 승인, 로고/사업자 정보 등록, JavaScript 플랫폼 도메인 `https://doolpy.github.io` 등록, Product Link 웹 도메인 `https://doolpy.github.io`, `https://www.instagram.com`, `https://wa.me` 등록, 무료 쿼터만 사용하고 유료 추가 사용을 활성화하지 않음.
 
 ## 재개 절차
 - 포스터와 JavaScript 키가 들어오면 `assets/anniversary-poster.jpg`를 추가하고 `app.js`의 `KAKAO_JAVASCRIPT_KEY` 값을 설정한다.
