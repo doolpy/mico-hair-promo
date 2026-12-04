@@ -7,7 +7,7 @@ const WHATSAPP_URL = "https://wa.me/60172412011";
 
 const copy = {
   en: {
-    brand:"SALON de MICO", copyright:"© SALON de MICO", eyebrow:"A CELEBRATION OF BEAUTY & YOU",
+    brand:"SALON de MICO", copyright:"© SALON de MICO", discountSuffix:"OFF", eyebrow:"A CELEBRATION OF BEAUTY & YOU",
     anniversary:"8TH ANNIVERSARY", special:"SPECIAL", offer:"Follow us on Instagram, book via WhatsApp and visit us to enjoy 20% OFF.",
     exclude:"Haircut excluded.", instagram:"Follow on Instagram", whatsapp:"Book via WhatsApp", artLine:"EIGHT YEARS\nOF YOUR BEAUTY",
     posterNote:"ANNIVERSARY SPECIAL · VISIT US", shareEyebrow:"CELEBRATE WITH US", shareTitle:"Share the anniversary offer",
@@ -19,7 +19,7 @@ const copy = {
     shareError:"KakaoTalk sharing could not initialize. Check the JavaScript key and registered site domain."
   },
   ko: {
-    brand:"살롱 드 미코", copyright:"© 살롱 드 미코", eyebrow:"아름다움과 함께한 8년",
+    brand:"살롱 드 미코", copyright:"© 살롱 드 미코", discountSuffix:"할인", eyebrow:"아름다움과 함께한 8년",
     anniversary:"8주년 기념", special:"특별 이벤트", offer:"인스타그램을 팔로우하고 WhatsApp으로 예약 후 방문하시면 20% 할인해 드립니다.",
     exclude:"커트 제외", instagram:"인스타그램 팔로우", whatsapp:"WhatsApp 예약", artLine:"아름다움과 함께한\n8년",
     posterNote:"8주년 특별 이벤트 · 매장 방문", shareEyebrow:"함께 축하해 주세요", shareTitle:"8주년 혜택 공유하기",
@@ -31,7 +31,7 @@ const copy = {
     shareError:"카카오톡 공유를 시작하지 못했습니다. JavaScript 키와 등록 도메인을 확인해 주세요."
   },
   zh: {
-    brand:"SALON de MICO", copyright:"© SALON de MICO", eyebrow:"与你共度美丽时光",
+    brand:"SALON de MICO", copyright:"© SALON de MICO", discountSuffix:"优惠", eyebrow:"与你共度美丽时光",
     anniversary:"八周年庆典", special:"周年特惠", offer:"关注我们的 Instagram，通过 WhatsApp 预约并到店，即可享受 20% 折扣。",
     exclude:"剪发项目除外。", instagram:"关注 Instagram", whatsapp:"WhatsApp 预约", artLine:"与你共同创造\n美丽的八年",
     posterNote:"周年特惠 · 欢迎到店", shareEyebrow:"与我们一同庆祝", shareTitle:"分享周年优惠",
