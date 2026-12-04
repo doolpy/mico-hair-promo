@@ -1,5 +1,5 @@
-// Replace this with the Kakao Developers JavaScript key (public client key) after app setup.
-const KAKAO_JAVASCRIPT_KEY = "YOUR_KAKAO_JAVASCRIPT_KEY";
+// Kakao Developers JavaScript key: public browser key restricted by the registered SDK domain.
+const KAKAO_JAVASCRIPT_KEY = "e90a5f0f838ac52493c2f4ae88421f13";
 const SITE_URL = "https://doolpy.github.io/mico-hair-promo/";
 const POSTER_URL = `${SITE_URL}assets/anniversary-poster.jpg`;
 const INSTAGRAM_URL = "https://www.instagram.com/mico_hair_johor/";
@@ -25,8 +25,8 @@ document.querySelectorAll("[data-lang]").forEach(button => button.addEventListen
 const shareButton = document.getElementById("kakao-share");
 const shareError = document.getElementById("share-error");
 shareButton.addEventListener("click", () => {
-  if (!window.Kakao || !Kakao.isInitialized() || KAKAO_JAVASCRIPT_KEY === "YOUR_KAKAO_JAVASCRIPT_KEY") {
-    shareError.textContent = "KakaoTalk sharing will be available after the Kakao app key and site domain are configured.";
+  if (!window.Kakao || !Kakao.isInitialized()) {
+    shareError.textContent = "KakaoTalk sharing could not initialize. Check the JavaScript key and registered site domain.";
     return;
   }
   Kakao.Share.sendDefault({
@@ -44,4 +44,4 @@ shareButton.addEventListener("click", () => {
   });
 });
 
-if (window.Kakao && KAKAO_JAVASCRIPT_KEY !== "YOUR_KAKAO_JAVASCRIPT_KEY") Kakao.init(KAKAO_JAVASCRIPT_KEY);
+if (window.Kakao) Kakao.init(KAKAO_JAVASCRIPT_KEY);
